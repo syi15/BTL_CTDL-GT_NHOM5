@@ -1,7 +1,7 @@
 //BTL CẤU TRÚC DỮ LIỆU VÀ GIẢI THUẬT
 //Nhóm 5 - LHP 261AIS120004 - GV: Nguyễn Hữu Tiến - 100931
 //Chủ đề 5:  Mô phỏng lịch sử điều hướng trình duyệt bằng Stack
-
+ 
 #include <iostream>
 #include <fstream>
 #include <string>
